@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Wellness Companion</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="header-content">
+                <div class="avatar">😊</div>
+                <div class="header-text">
+                    <h2>Your Wellness Companion</h2>
+                    <p>Your conversations are private & secure</p>
+                </div>
+            </div>
+            <div class="header-controls">
+                <div class="info-icon" data-tooltip="I'm an AI assistant, not a replacement for medical advice.">
+                    <span>&#9432;</span>
+                </div>
+                <div class="theme-switch-wrapper">
+                    <label class="theme-switch" for="checkbox">
+                        <input type="checkbox" id="checkbox" />
+                        <div class="slider round"></div>
+                    </label>
+                </div>
+            </div>
+        </header>
+
+        <main class="chat-box" id="chat-box">
+            <div class="chat-message bot-message">
+                <p>Hi there 👋, I’m here to listen. How are you feeling today?</p>
+            </div>
+        </main>
+
+        <section class="mood-tracker">
+            <button class="mood-emoji" data-mood="I'm feeling happy">😊</button>
+            <button class="mood-emoji" data-mood="I'm feeling neutral">😐</button>
+            <button class="mood-emoji" data-mood="I'm feeling sad">😢</button>
+            <button class="mood-emoji" data-mood="I'm feeling angry">😡</button>
+            <button class="mood-emoji" data-mood="I'm feeling tired">😴</button>
+        </section>
+        
+        <section class="quick-actions">
+            <button class="quick-actions__btn">🧘 Relaxation Exercise</button>
+            <button class="quick-actions__btn">📖 Coping Tips</button>
+            <button class="quick-actions__btn--crisis">📞 Crisis Helpline</button>
+        </section>
+
+        <footer class="input-section">
+            <input type="text" id="user-input" placeholder="Type your thoughts here..." autocomplete="off">
+            <button id="send-btn" aria-label="Send Message">➤</button>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
